@@ -48,7 +48,7 @@ The AI skill requires a **Linux host with internet access**. If your current mac
 Open your AI assistant (Claude, Gemini, or OpenCode) and use this prompt:
 
 ```
-Download all packages for Kubernetes v1.34.6 offline deployment targeting el9 on root@10.127.199.185 at /root/K8s_Automation_Ansible
+Download all packages for Kubernetes v1.34.6 offline deployment targeting el9 on <user>@<build-host> at /root/K8s_Automation_Ansible
 ```
 
 **What the AI does:**
